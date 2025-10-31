@@ -6,7 +6,7 @@ illusion.server \   # continues function call in a newline
     --[method]="[path]->[function]"
 ```
 
-For an example, when I access / from a browser (GET), I want "index" to execute.
+For example: when I access / from a browser (GET), I want "index" to execute.
 
 ```sh
 function index() {
