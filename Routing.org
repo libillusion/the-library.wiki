@@ -5,7 +5,9 @@ Routes is defined in illusion.server as so:
 illusion.server \   # continues function call in a newline
     --[method]="[path]->[function]"
 ```
+
 For an example, when I access / from a browser (GET), I want "index" to execute.
+
 ```sh
 function index() {
     # anything in stdout (output) is your return data
