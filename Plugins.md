@@ -8,7 +8,7 @@ illusion.server \
 
 Please note that there will be a **WARNING** that you can ignore, please run it bare so you can get more insights.
 
-The warning will block program execution flow.
+The warning is going to **block** your program execution flow, so make sure to execute it once to find out ;)
 
 ## Plugins API
 
